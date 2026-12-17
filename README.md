@@ -50,7 +50,7 @@ Documenting my cybersecurity learning journey:
 
 ## Projects
 
-Upcoming practical projects:
+Practical projects:
 
 1. Windows Event Log Investigation
 2. SIEM Alert Investigation
